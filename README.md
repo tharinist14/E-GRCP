@@ -1,6 +1,11 @@
 # React + Vite
 
+## Live Demo
+**Project Link:** https://e-grcp-puce.vercel.app/login
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+
+## Official Vite Plugins
 
 Currently, two official plugins are available:
 
@@ -11,8 +16,10 @@ Currently, two official plugins are available:
 
 The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
 
-Note: This will impact Vite dev & build performances.
+**Note:** This will impact Vite development and build performances.
 
-## Expanding the ESLint configuration
+## Expanding the ESLint Configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled.
+
+Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
