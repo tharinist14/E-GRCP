@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "John Smith",
+    "email": "employee@egrcp.com",
+    "password": "123456",
+    "role": "Employee"
+  },
+  {
+    "id": 2,
+    "name": "Sarah Johnson",
+    "email": "manager@egrcp.com",
+    "password": "123456",
+    "role": "Manager"
+  },
+  {
+    "id": 3,
+    "name": "David Lee",
+    "email": "compliance@egrcp.com",
+    "password": "123456",
+    "role": "Compliance Officer"
+  },
+  {
+    "id": 4,
+    "name": "Emma Wilson",
+    "email": "auditor@egrcp.com",
+    "password": "123456",
+    "role": "Auditor"
+  },
+  {
+    "id": 5,
+    "name": "Admin",
+    "email": "admin@egrcp.com",
+    "password": "123456",
+    "role": "Administrator"
+  }
+]

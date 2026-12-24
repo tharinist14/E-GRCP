@@ -1,0 +1,32 @@
+[
+  {
+    "id": "PR-1001",
+    "title": "Purchase Dell Laptops",
+    "department": "IT",
+    "vendor": "Dell Technologies",
+    "amount": 250000,
+    "status": "Pending",
+    "requestedBy": "John Smith",
+    "date": "2026-06-20"
+  },
+  {
+    "id": "PR-1002",
+    "title": "Office Chairs",
+    "department": "Admin",
+    "vendor": "Godrej",
+    "amount": 85000,
+    "status": "Approved",
+    "requestedBy": "Emma Wilson",
+    "date": "2026-06-18"
+  },
+  {
+    "id": "PR-1003",
+    "title": "Cloud Subscription",
+    "department": "IT",
+    "vendor": "Microsoft",
+    "amount": 420000,
+    "status": "Rejected",
+    "requestedBy": "Sarah Johnson",
+    "date": "2026-06-15"
+  }
+]

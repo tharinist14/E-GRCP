@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "vendorCode": "VND1001",
+    "name": "Dell Technologies",
+    "category": "Hardware",
+    "contact": "John David",
+    "email": "john@dell.com",
+    "phone": "+91-9876543210",
+    "city": "Bangalore",
+    "risk": "Low",
+    "status": "Active"
+  },
+  {
+    "id": 2,
+    "vendorCode": "VND1002",
+    "name": "Microsoft",
+    "category": "Software",
+    "contact": "Alice",
+    "email": "alice@microsoft.com",
+    "phone": "+91-9999999999",
+    "city": "Hyderabad",
+    "risk": "Medium",
+    "status": "Active"
+  },
+  {
+    "id": 3,
+    "vendorCode": "VND1003",
+    "name": "Oracle",
+    "category": "Cloud",
+    "contact": "David",
+    "email": "david@oracle.com",
+    "phone": "+91-8888888888",
+    "city": "Mumbai",
+    "risk": "High",
+    "status": "Inactive"
+  }
+]

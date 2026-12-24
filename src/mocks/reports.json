@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "reportName": "Procurement Report",
+    "category": "Procurement",
+    "createdBy": "Admin",
+    "createdDate": "2026-07-01",
+    "status": "Generated"
+  },
+  {
+    "id": 2,
+    "reportName": "Vendor Risk Report",
+    "category": "Vendor",
+    "createdBy": "Manager",
+    "createdDate": "2026-07-02",
+    "status": "Generated"
+  },
+  {
+    "id": 3,
+    "reportName": "Compliance Report",
+    "category": "Compliance",
+    "createdBy": "Compliance Officer",
+    "createdDate": "2026-07-03",
+    "status": "Pending"
+  },
+  {
+    "id": 4,
+    "reportName": "Risk Assessment",
+    "category": "Risk",
+    "createdBy": "Risk Team",
+    "createdDate": "2026-07-04",
+    "status": "Generated"
+  }
+]

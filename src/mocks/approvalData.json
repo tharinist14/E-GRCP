@@ -1,0 +1,34 @@
+[
+  {
+    "id": "REQ-1001",
+    "employee": "John Smith",
+    "department": "IT",
+    "title": "Purchase Dell Laptops",
+    "amount": 250000,
+    "status": "Pending"
+  },
+  {
+    "id": "REQ-1002",
+    "employee": "Emma Wilson",
+    "department": "HR",
+    "title": "Office Chairs",
+    "amount": 85000,
+    "status": "Approved"
+  },
+  {
+    "id": "REQ-1003",
+    "employee": "David Lee",
+    "department": "Finance",
+    "title": "Oracle License",
+    "amount": 350000,
+    "status": "Rejected"
+  },
+  {
+    "id": "REQ-1004",
+    "employee": "Sarah Johnson",
+    "department": "Operations",
+    "title": "Network Upgrade",
+    "amount": 450000,
+    "status": "Escalated"
+  }
+]

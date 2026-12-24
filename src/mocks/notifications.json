@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "New Procurement Request",
+    "message": "Laptop procurement request submitted.",
+    "priority": "High",
+    "read": false,
+    "time": "5 mins ago"
+  },
+  {
+    "id": 2,
+    "title": "Vendor Approved",
+    "message": "Dell Technologies has been approved.",
+    "priority": "Medium",
+    "read": true,
+    "time": "30 mins ago"
+  },
+  {
+    "id": 3,
+    "title": "Compliance Alert",
+    "message": "Oracle GST certificate expired.",
+    "priority": "High",
+    "read": false,
+    "time": "1 hour ago"
+  },
+  {
+    "id": 4,
+    "title": "Risk Updated",
+    "message": "Risk score increased for Vendor VND1003.",
+    "priority": "Low",
+    "read": true,
+    "time": "Yesterday"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "kpis": {
+    "totalRisks": 58,
+    "high": 12,
+    "medium": 21,
+    "low": 25
+  },
+
+  "riskTrend": [
+    { "month": "Jan", "risks": 12 },
+    { "month": "Feb", "risks": 18 },
+    { "month": "Mar", "risks": 22 },
+    { "month": "Apr", "risks": 16 },
+    { "month": "May", "risks": 28 },
+    { "month": "Jun", "risks": 20 }
+  ],
+
+  "riskDistribution": [
+    { "name": "High", "value": 12 },
+    { "name": "Medium", "value": 21 },
+    { "name": "Low", "value": 25 }
+  ]
+}

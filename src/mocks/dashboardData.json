@@ -1,0 +1,45 @@
+{
+  "kpis": {
+    "totalRequests": 1560,
+    "pendingRequests": 245,
+    "approvedRequests": 1180,
+    "rejectedRequests": 135,
+    "vendors": 210,
+    "risks": 34,
+    "complianceIssues": 12
+  },
+
+  "monthlyProcurement": [
+    { "month": "Jan", "requests": 120 },
+    { "month": "Feb", "requests": 180 },
+    { "month": "Mar", "requests": 210 },
+    { "month": "Apr", "requests": 260 },
+    { "month": "May", "requests": 240 },
+    { "month": "Jun", "requests": 310 }
+  ],
+
+  "departmentSpending": [
+    { "department": "IT", "amount": 650000 },
+    { "department": "HR", "amount": 180000 },
+    { "department": "Finance", "amount": 420000 },
+    { "department": "Operations", "amount": 810000 }
+  ],
+
+  "activities": [
+    {
+      "id": 1,
+      "title": "Procurement Request PR-1024 Approved",
+      "time": "10 mins ago"
+    },
+    {
+      "id": 2,
+      "title": "Vendor ABC Pvt Ltd Added",
+      "time": "35 mins ago"
+    },
+    {
+      "id": 3,
+      "title": "Compliance Issue Detected",
+      "time": "1 hour ago"
+    }
+  ]
+}
